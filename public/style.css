@@ -455,6 +455,64 @@ h2,h3 {
   font-size: 1.12em;
 }
 
+.hero.hero-banner {
+  padding: 16px 0 0;
+}
+
+.invitation-banner {
+  position: relative;
+  container-type: inline-size;
+  max-width: 640px;
+  margin: auto;
+}
+
+.invitation-banner > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.banner-names {
+  position: absolute;
+  inset: 0;
+  color: #79501b;
+  font: 400 8.2cqw/1 The Nautigal, cursive;
+  text-align: center;
+  pointer-events: none;
+  outline: none;
+}
+
+.banner-couple {
+  position: absolute;
+  left: 19%;
+  width: 62%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-couple-one {
+  top: 28.9%;
+  height: 14.5%;
+}
+
+.banner-couple-two {
+  top: 47.6%;
+  height: 13.4%;
+}
+
+.banner-amp {
+  font: 400 .48em/1 EB Garamond, serif;
+  margin: .12em 0;
+}
+
+@media(max-width: 640px) {
+  .hero.hero-banner {
+    padding-top: 0;
+  }
+}
+
 .ceremony {
   position: relative;
   padding: 1px 12px 56px;
