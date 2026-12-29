@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#996247">
+  <title>Wedding Celebrations</title>
+  <link rel="icon" href="/assets/heart.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/EBGaramond.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/TheNautigal.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body class="closed">
+  <section class="envelope" id="envelope" aria-label="Invitation cover">
+    <div class="petals" id="petals" aria-hidden="true"></div>
+    <div class="cover-card">
+      <img class="cover-flower left" src="/assets/top-flower.webp" alt="">
+      <img class="cover-flower right" src="/assets/bottom.webp" alt="">
+      <div class="cover-content">
+        <div class="seal" aria-hidden="true">♥</div>
+        <p class="cover-label">Wedding celebrations</p>
+        <h1 class="sr-only">Two weddings</h1>
+        <div class="cover-couples">
+          <div class="cover-couple"><span>Mohammed Amjad</span><span class="ampersand">&amp;</span><span>Razana Mariyam</span></div>
+          <div class="cover-couple"><span>Nihala</span><span class="ampersand">&amp;</span><span>Anees P</span></div>
+        </div>
+        <div class="ornament" aria-hidden="true">❦</div>
+        <p class="cover-date">January 19, 2027 · 5:00 PM</p>
+        <p class="cordial">Kohinoor Parambilpeedika Road</p>
+        <button id="open-invitation" class="pill" type="button">Open</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="invitation" id="invitation" inert>
+    <div class="floral-background" aria-hidden="true">
+      <img src="/assets/middle.webp" class="middle-flower one" alt="">
+      <img src="/assets/middle.webp" class="middle-flower two" alt="">
+      <img src="/assets/bottom.webp" class="bottom-flower" alt="">
+    </div>
+    <section class="hero" aria-labelledby="invitation-heading">
+      <img class="hero-flower" src="/assets/top-flower.webp" alt="">
+      <h1 class="eyebrow" id="invitation-heading" tabindex="-1">THE WEDDINGS</h1>
+      <div class="script-names">
+        <div class="script-couple"><span class="person-name">Mohammed Amjad</span><span class="ampersand">&amp;</span><span class="person-name">Razana Mariyam</span></div>
+        <div class="script-couple"><span class="person-name">Nihala</span><span class="ampersand">&amp;</span><span class="person-name">Anees P</span></div>
+      </div>
+      <div class="shared-details">
+        <p class="shared-date"><time datetime="2027-01-19T17:00:00+05:30">Tuesday, January 19, 2027</time></p>
+        <p>5:00 PM</p>
+        <p>Kohinoor Parambilpeedika Road</p>
+      </div>
+    </section>
+    <section class="ceremony">
+      <p class="announcement">WITH THE BLESSINGS OF OUR FAMILIES</p>
+      <div class="family-groups">
+        <section class="family-group" aria-labelledby="family-one">
+          <h2 id="family-one"><span>Mohammed Amjad</span> <span><i>&amp;</i> Razana Mariyam</span></h2>
+          <div class="families">
+            <div>
+              <p class="family-person">Mohammed Amjad</p>
+              <p class="parents-prefix">Mr. &amp; Mrs.</p>
+              <p class="parent-name">Basheer Haji Kozhithodi<br>Hafsath</p>
+              <p class="address">Kammiliyil House<br>Neerolpalam<br>Thenhippalam<br>Malappuram</p>
+            </div>
+            <div>
+              <p class="family-person">Razana Mariyam</p>
+              <p class="parents-prefix">Mr. &amp; Mrs.</p>
+              <p class="parent-name">Shukoor Ali Nambeeri<br>Saudabi</p>
+              <p class="address">Shukoor Manzil<br>Urumi Bazar, Padikkal<br>Velimukku South<br>Malappuram</p>
+            </div>
+          </div>
+        </section>
+        <section class="family-group" aria-labelledby="family-two">
+          <h2 id="family-two"><span>Nihala</span> <span><i>&amp;</i> Anees P</span></h2>
+          <div class="families">
+            <div>
+              <p class="family-person">Nihala</p>
+              <p class="parents-prefix">Mrs.</p>
+              <p class="parent-name">Fousiya Kozhithodi</p>
+              <p class="address">Kammiliyil House<br>Neerolpalam<br>Thenhippalam<br>Malappuram</p>
+            </div>
+            <div>
+              <p class="family-person">Anees P</p>
+              <p class="parents-prefix">Mr. &amp; Mrs.</p>
+              <p class="parent-name">Late Abbas Pulikkalakath<br>Sabeena</p>
+              <p class="address">KPH Road, Parappanangadi<br>Parappanagadi</p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="event">
+        <h2>THE WEDDING CELEBRATIONS</h2>
+        <p class="time">5:00 PM</p>
+        <div class="date-line"><span>TUESDAY</span><strong>19</strong><span>JANUARY</span></div>
+        <p class="year">2027</p>
+        <h3 class="countdown-heading">Countdown</h3>
+        <p id="countdown" class="countdown" aria-label="Time until the weddings">January 19, 2027 · 5:00 PM</p>
+        <table class="calendar" aria-label="January 2027">
+          <caption>January 2027</caption>
+          <thead><tr><th scope="col">Mo</th><th scope="col">Tu</th><th scope="col">We</th><th scope="col">Th</th><th scope="col">Fr</th><th scope="col">Sa</th><th scope="col">Su</th></tr></thead>
+          <tbody>
+            <tr><td></td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td></tr>
+            <tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+            <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
+            <tr><td>18</td><td aria-label="January 19, wedding day"><span class="special">19</span></td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+            <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+          </tbody>
+        </table>
+        <a id="calendar-link" class="calendar-link" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Celebrations%3A+Mohammed+Amjad+%26+Razana+Mariyam%2C+Nihala+%26+Anees+P&amp;dates=20270119T113000Z%2F20270119T133000Z&amp;ctz=Asia%2FKolkata&amp;location=Kohinoor+Parambilpeedika+Road">Add to Calendar</a>
+        <button class="pill rsvp-button" id="show-rsvp" type="button">CONFIRM ATTENDANCE</button>
+      </div>
+    </section>
+    <section class="venue">
+      <h2>WEDDING VENUE</h2>
+      <p>Kohinoor Parambilpeedika Road</p>
+      <iframe title="Kohinoor Parambilpeedika Road location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=11.111771,75.913231&amp;output=embed"></iframe>
+      <a class="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=11.111771,75.913231" target="_blank" rel="noopener">♧ &nbsp; Get directions</a>
+    </section>
+    <footer>
+      <p>Your presence would be the greatest gift we could receive!</p>
+      <span aria-hidden="true">♡</span>
+    </footer>
+  </main>
+  <audio id="music" src="/assets/invitation-music.mp3" preload="none"></audio>
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="Play music" aria-pressed="false" hidden>
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <button id="scroll-toggle" class="scroll-toggle" type="button" aria-label="Resume automatic scrolling" title="Resume automatic scrolling" aria-pressed="false" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="scroll-play" d="m7 8 5 5 5-5m-10 6 5 5 5-5"></path><path class="scroll-pause" d="M9 6v12M15 6v12"></path></svg>
+  </button>
+  <dialog id="rsvp-dialog" aria-labelledby="rsvp-title">
+    <button type="button" id="close-rsvp" class="close-dialog" aria-label="Close">×</button>
+    <h2 id="rsvp-title">Confirm your attendance</h2>
+    <p class="rsvp-intro">Your presence would be an honor. Please RSVP so we can prepare the warmest welcome for you.</p>
+    <form id="rsvp-form" method="post">
+      <input type="hidden" name="form-name" value="rsvp">
+      <label for="rsvp-name">Your name</label>
+      <input id="rsvp-name" name="name" placeholder="Enter your name" maxlength="100" autocomplete="name" required>
+      <fieldset>
+        <legend>Will you attend?</legend>
+        <label class="choice"><input type="radio" name="attendance" value="yes" required><span>✓</span>I will attend</label>
+        <label class="choice"><input type="radio" name="attendance" value="no"><span>×</span>Sorry, I can't make it</label>
+      </fieldset>
+      <div class="honeypot" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="confirm" type="submit">Confirm</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+</body>
+</html>
