@@ -175,6 +175,13 @@ h2,h3 {
   margin-bottom: 16px;
 }
 
+.cover-greeting {
+  font-family: "Geeza Pro", "Noto Naskh Arabic", serif;
+  font-size: clamp(20px, 4vw, 26px);
+  line-height: 1.7;
+  margin: 0 0 4px;
+}
+
 .cover-couples {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -226,6 +233,24 @@ h2,h3 {
 
 .cordial {
   margin: 18px 0 22px;
+}
+
+.cover-location {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.cover-location svg {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .pill {
@@ -578,14 +603,11 @@ h2,h3 {
 }
 
 .calendar-link {
-  display: block;
-  text-underline-offset: 4px;
-  margin-bottom: 12px;
-  font-size: 14px;
-}
-
-.rsvp-button {
+  display: inline-block;
   font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 20px;
 }
 
 .venue {
@@ -1015,21 +1037,6 @@ legend {
   padding-top: 28px;
 }
 
-.family-group h2 {
-  font: 400 clamp(22px, 3vw, 30px)/1.18 EB Garamond,serif;
-  margin: 0 0 24px;
-  text-wrap: balance;
-}
-
-.family-group h2 span {
-  display: block;
-}
-
-.family-group h2 i {
-  font-size: .8em;
-  font-weight: 400;
-}
-
 .family-group .families {
   display: flex;
   flex-direction: column;
@@ -1044,9 +1051,19 @@ legend {
 }
 
 .family-group .family-person {
-  font: 600 clamp(16px, 2vw, 19px)/1.3 EB Garamond,serif;
+  font: 600 clamp(23px, 3vw, 30px)/1.25 EB Garamond,serif;
+  color: #805039;
   margin: 0;
   text-wrap: balance;
+}
+
+.family-person::after {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 1px;
+  margin: 6px auto 4px;
+  background: #99624777;
 }
 
 .family-group .parents-prefix {

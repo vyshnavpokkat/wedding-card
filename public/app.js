@@ -8,7 +8,6 @@ const openButton = byId('open-invitation');
 const music = byId('music');
 const musicButton = byId('music-toggle');
 const scrollButton = byId('scroll-toggle');
-const dialog = byId('rsvp-dialog');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let scrolling = false;
 let frame = 0;
@@ -170,50 +169,3 @@ function openInvitation(withMusic = true) {
 }
 openButton.addEventListener('click', () => openInvitation());
 if (new URLSearchParams(location.search).get('open') === '1') openInvitation(false);
-
-byId('show-rsvp').addEventListener('click', () => {
-  setScrolling(false);
-  const status = byId('rsvp-form').querySelector('.form-status');
-  status.textContent = '';
-  status.classList.remove('error');
-  dialog.showModal();
-  byId('rsvp-name').focus();
-});
-byId('close-rsvp').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => {
-  if (event.target !== dialog) return;
-  const bounds = dialog.getBoundingClientRect();
-  if (event.clientX < bounds.left || event.clientX > bounds.right ||
-      event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
-});
-
-function attachSubmission(form, endpoint, successMessage) {
-  const status = form.querySelector('.form-status');
-  form.addEventListener('submit', async event => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    const submit = form.querySelector('[type="submit"]');
-    const values = Object.fromEntries(new FormData(form));
-    submit.disabled = true;
-    status.classList.remove('error');
-    status.textContent = 'Sending…';
-    try {
-      const netlify = form.dataset.submitMode === 'netlify';
-      const response = await fetch(netlify ? '/' : endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': netlify ? 'application/x-www-form-urlencoded' : 'application/json' },
-        body: netlify ? new URLSearchParams(new FormData(form)).toString() : JSON.stringify(values),
-        signal: AbortSignal.timeout(25000)
-      });
-      if (!response.ok) throw new Error('Submission failed');
-      form.reset();
-      status.textContent = successMessage;
-    } catch {
-      status.classList.add('error');
-      status.textContent = 'Your response could not be saved. Please try again.';
-    } finally {
-      submit.disabled = false;
-    }
-  });
-}
-attachSubmission(byId('rsvp-form'), '/api/rsvp', 'Thank you. Your attendance response has been received privately.');

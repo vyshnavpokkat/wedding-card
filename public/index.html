@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#996247">
-  <title>Wedding Celebrations</title>
+  <title>Wedding Invitation</title>
   <link rel="icon" href="/assets/heart.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/EBGaramond.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/TheNautigal.ttf" as="font" type="font/ttf" crossorigin>
@@ -19,7 +19,8 @@
       <img class="cover-flower right" src="/assets/bottom.webp" alt="">
       <div class="cover-content">
         <div class="seal" aria-hidden="true">♥</div>
-        <p class="cover-label">Wedding celebrations</p>
+        <p class="cover-greeting" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p>
+        <p class="cover-label">Wedding Invitation</p>
         <h1 class="sr-only">Two weddings</h1>
         <div class="cover-couples">
           <div class="cover-couple"><span>Mohammed Amjad</span><span class="ampersand">&amp;</span><span>Razana Mariyam</span></div>
@@ -27,7 +28,7 @@
         </div>
         <div class="ornament" aria-hidden="true">❦</div>
         <p class="cover-date">January 19, 2027 · 5:00 PM</p>
-        <p class="cordial">Kohinoor Parambilpeedika Road</p>
+        <p class="cordial cover-location"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s7-7.1 7-13a7 7 0 1 0-14 0c0 5.9 7 13 7 13Z"></path><circle cx="12" cy="9" r="2.5"></circle></svg><span>KAMMILIYIL HOUSE NEEROLPALAM</span></p>
         <button id="open-invitation" class="pill" type="button">Open</button>
       </div>
     </div>
@@ -55,43 +56,41 @@
     <section class="ceremony">
       <p class="announcement">WITH THE BLESSINGS OF OUR FAMILIES</p>
       <div class="family-groups">
-        <section class="family-group" aria-labelledby="family-one">
-          <h2 id="family-one"><span>Mohammed Amjad</span> <span><i>&amp;</i> Razana Mariyam</span></h2>
+        <section class="family-group" aria-label="First family">
           <div class="families">
             <div>
-              <p class="family-person">Mohammed Amjad</p>
+              <h2 class="family-person">Mohammed Amjad</h2>
               <p class="parents-prefix">Mr. &amp; Mrs.</p>
               <p class="parent-name">Basheer Haji Kozhithodi<br>Hafsath</p>
               <p class="address">Kammiliyil House<br>Neerolpalam<br>Thenhippalam<br>Malappuram</p>
             </div>
             <div>
-              <p class="family-person">Razana Mariyam</p>
+              <h2 class="family-person">Razana Mariyam</h2>
               <p class="parents-prefix">Mr. &amp; Mrs.</p>
               <p class="parent-name">Shukoor Ali Nambeeri<br>Saudabi</p>
               <p class="address">Shukoor Manzil<br>Urumi Bazar, Padikkal<br>Velimukku South<br>Malappuram</p>
             </div>
           </div>
         </section>
-        <section class="family-group" aria-labelledby="family-two">
-          <h2 id="family-two"><span>Nihala</span> <span><i>&amp;</i> Anees P</span></h2>
+        <section class="family-group" aria-label="Second family">
           <div class="families">
             <div>
-              <p class="family-person">Nihala</p>
+              <h2 class="family-person">Nihala</h2>
               <p class="parents-prefix">Mrs.</p>
               <p class="parent-name">Fousiya Kozhithodi</p>
               <p class="address">Kammiliyil House<br>Neerolpalam<br>Thenhippalam<br>Malappuram</p>
             </div>
             <div>
-              <p class="family-person">Anees P</p>
+              <h2 class="family-person">Anees P</h2>
               <p class="parents-prefix">Mr. &amp; Mrs.</p>
-              <p class="parent-name">Late Abbas Pulikkalakath<br>Sabeena</p>
+              <p class="parent-name">Abbas Pulikkalakath (Late)<br>Sabeena</p>
               <p class="address">KPH Road, Parappanangadi<br>Parappanagadi</p>
             </div>
           </div>
         </section>
       </div>
       <div class="event">
-        <h2>THE WEDDING CELEBRATIONS</h2>
+        <h2>THE WEDDING INVITATION</h2>
         <p class="time">5:00 PM</p>
         <div class="date-line"><span>TUESDAY</span><strong>19</strong><span>JANUARY</span></div>
         <p class="year">2027</p>
@@ -108,8 +107,7 @@
             <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
           </tbody>
         </table>
-        <a id="calendar-link" class="calendar-link" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Celebrations%3A+Mohammed+Amjad+%26+Razana+Mariyam%2C+Nihala+%26+Anees+P&amp;dates=20270119T113000Z%2F20270119T133000Z&amp;ctz=Asia%2FKolkata&amp;location=Kohinoor+Parambilpeedika+Road">Add to Calendar</a>
-        <button class="pill rsvp-button" id="show-rsvp" type="button">CONFIRM ATTENDANCE</button>
+        <a id="calendar-link" class="pill calendar-link" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Invitation%3A+Mohammed+Amjad+%26+Razana+Mariyam%2C+Nihala+%26+Anees+P&amp;dates=20270119T113000Z%2F20270119T133000Z&amp;ctz=Asia%2FKolkata&amp;location=Kohinoor+Parambilpeedika+Road">Add to Calendar</a>
       </div>
     </section>
     <section class="venue">
@@ -130,23 +128,5 @@
   <button id="scroll-toggle" class="scroll-toggle" type="button" aria-label="Resume automatic scrolling" title="Resume automatic scrolling" aria-pressed="false" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path class="scroll-play" d="m7 8 5 5 5-5m-10 6 5 5 5-5"></path><path class="scroll-pause" d="M9 6v12M15 6v12"></path></svg>
   </button>
-  <dialog id="rsvp-dialog" aria-labelledby="rsvp-title">
-    <button type="button" id="close-rsvp" class="close-dialog" aria-label="Close">×</button>
-    <h2 id="rsvp-title">Confirm your attendance</h2>
-    <p class="rsvp-intro">Your presence would be an honor. Please RSVP so we can prepare the warmest welcome for you.</p>
-    <form id="rsvp-form" method="post">
-      <input type="hidden" name="form-name" value="rsvp">
-      <label for="rsvp-name">Your name</label>
-      <input id="rsvp-name" name="name" placeholder="Enter your name" maxlength="100" autocomplete="name" required>
-      <fieldset>
-        <legend>Will you attend?</legend>
-        <label class="choice"><input type="radio" name="attendance" value="yes" required><span>✓</span>I will attend</label>
-        <label class="choice"><input type="radio" name="attendance" value="no"><span>×</span>Sorry, I can't make it</label>
-      </fieldset>
-      <div class="honeypot" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
-      <button class="confirm" type="submit">Confirm</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
-  </dialog>
 </body>
 </html>
